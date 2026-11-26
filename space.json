@@ -1,0 +1,13 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Paper Trade Tracker",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "paper-trade-tracker",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}

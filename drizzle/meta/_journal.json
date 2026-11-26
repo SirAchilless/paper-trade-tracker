@@ -1,0 +1,83 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795666021083,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795666021083,
+      "tag": "0002_trades_and_snapshots",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795667026285,
+      "tag": "0003_add_debit_call_spread_support",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795672469059,
+      "tag": "0004_add_buy_qty_for_backspread",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795673271120,
+      "tag": "0005_add_sell_expiry_for_diagonal",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1795674828638,
+      "tag": "0006_add_research_programme_nifty_trades",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1795675544475,
+      "tag": "0007_add_index_quotes_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1795675763304,
+      "tag": "0008_add_charges_breakdown_to_snapshots",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1795677916161,
+      "tag": "0009_add_capital_flows_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1795678353911,
+      "tag": "0010_add_exit_rule_and_note_to_trades",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1795678621228,
+      "tag": "0011_add_counterparty_to_capital_flows",
+      "breakpoints": true
+    }
+  ]
+}
